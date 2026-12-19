@@ -1,0 +1,22 @@
+pkg/traceql/ast_execute.go
+  h_9965174a56a6bb 554-589
+pkg/traceql/ast_execute_test.go
+  h_9965174a56a6bb 1930,1932-1947,1949
+tempodb/encoding/vparquet5/block_traceql.go
+  h_9965174a56a6bb 3275-3276
+tempodb/encoding/vparquet5/block_traceql_array_filters_test.go
+  h_9965174a56a6bb 1-131
+tempodb/encoding/vparquet5/block_traceql_fetch.go
+  h_9965174a56a6bb 1246-1247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05f6f56dd06a8a4f899ce0fdd3236259407e710a",
+  "prompts": {},
+  "humans": {
+    "h_9965174a56a6bb": {
+      "author": "Rahul Kumar <33459576+RahulkumarRV@users.noreply.github.com>"
+    }
+  }
+}
